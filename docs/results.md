@@ -31,7 +31,7 @@ not a population-level estimate of which algorithm trains better.
   denominator and no independent per-riser/contact measurement. It does not
   establish a measured 28 cm climbing success rate.
 
-Source: [public technical report](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/blob/main/TECHNICAL_REPORT.md),
-[frozen report tag](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/releases/tag/v1.1.0).
+Source: [public technical report](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/TECHNICAL_REPORT.md),
+[frozen report tag](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/releases/tag/v1.1.0).
 The existing report is unchanged. Source-document hashes are retained in
 [the public-safe provenance record](media-provenance.json).

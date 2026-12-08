@@ -75,7 +75,7 @@ recording at the original speed.
 
 <table>
 <tr><td width="50%"><a href="media/recordings/rocky-stairs.mp4"><img src="media/rough/fixed-policy-rocky-trail.gif" width="440" alt="Blind high-obstacle locomotion policy on irregular rocky stairs"></a><br><strong>Rocky stairs</strong><br>Uneven treads, surface relief and changes of direction.</td><td width="50%"><a href="media/recordings/friction-tiles.mp4"><img src="media/rough/fixed-policy-friction-tiles.gif" width="440" alt="Blind high-obstacle locomotion policy crossing friction tiles"></a><br><strong>Friction variation</strong><br>Playback across a randomized friction-tile field.</td></tr>
-<tr><td width="50%"><a href="media/recordings/separate-block-course.mp4"><img src="media/high-obstacle/separate-block-playback.gif" width="440" alt="Blind high-obstacle locomotion policy on separate raised blocks"></a><br><strong>Separate-block course</strong><br>Raised blocks with ground between obstacles.</td><td width="50%"><a href="https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4"><img src="media/high-obstacle/historical-reference-stair-attempt.gif" width="440" alt="Historical reference attempting stairs in simulation"></a><br><strong>Historical reference</strong><br>Independent qualitative context; not a matched video trial.</td></tr>
+<tr><td width="50%"><a href="media/recordings/separate-block-course.mp4"><img src="media/high-obstacle/separate-block-playback.gif" width="440" alt="Blind high-obstacle locomotion policy on separate raised blocks"></a><br><strong>Separate-block course</strong><br>Raised blocks with ground between obstacles.</td><td width="50%"><a href="https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4"><img src="media/high-obstacle/historical-reference-stair-attempt.gif" width="440" alt="Historical reference attempting stairs in simulation"></a><br><strong>Historical reference</strong><br>Independent qualitative context; not a matched video trial.</td></tr>
 </table>
 
 The hero above shows a configured 28 cm stair scene:
@@ -109,9 +109,9 @@ part of the learning problem rather than a final check.
 
 I investigate that question with **Deepan Muthirayan** in
 [*Experience Allocation and Acquisition–Retention Trade-offs in Blind Quadruped
-Obstacle Learning*](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl).
+Obstacle Learning*](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl).
 The technical report explains the matched continuation experiment, exposure
-records and per-task counterexamples. [Report v1.1.0](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/releases/tag/v1.1.0) ·
+records and per-task counterexamples. [Report v1.1.0](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/releases/tag/v1.1.0) ·
 [Citation](CITATION.cff).
 
 ## Evaluation scope
@@ -125,19 +125,19 @@ questions and hardware safety remain unresolved.
 
 ## Engineering and code
 
-[Robot Policy Tools](https://github.com/Bhuvanlakhera23/robot-policy-tools) is a separate,
+[Robot Policy Tools](https://github.com/BhuvanLakhera/robot-policy-tools) is a separate,
 MIT-licensed software project for policy I/O validation and offline signal analysis.
 It **was not used to generate the original high-obstacle benchmark**.
-Inspect its [source](https://github.com/Bhuvanlakhera23/robot-policy-tools/tree/main/src/robot_policy_tools),
-[tests](https://github.com/Bhuvanlakhera23/robot-policy-tools/tree/main/tests),
-[synthetic example](https://github.com/Bhuvanlakhera23/robot-policy-tools/blob/main/examples/synthetic.py)
-and [passing CPU CI](https://github.com/Bhuvanlakhera23/robot-policy-tools/actions/runs/43023067171).
+Inspect its [source](https://github.com/BhuvanLakhera/robot-policy-tools/tree/main/src/robot_policy_tools),
+[tests](https://github.com/BhuvanLakhera/robot-policy-tools/tree/main/tests),
+[synthetic example](https://github.com/BhuvanLakhera/robot-policy-tools/blob/main/examples/synthetic.py)
+and [passing CPU CI](https://github.com/BhuvanLakhera/robot-policy-tools/actions/runs/43023067171).
 
 This showcase is a research/engineering portfolio. Inspect the public
-[analysis scripts](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/tree/main/scripts)
-and [figure renderer](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/blob/main/scripts/render_figures.py)
+[analysis scripts](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/tree/main/scripts)
+and [figure renderer](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/scripts/render_figures.py)
 in the companion research repository. Its
-[reproduction guide](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/blob/main/docs/REPRODUCIBILITY.md)
+[reproduction guide](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/docs/REPRODUCIBILITY.md)
 explains CPU analysis and integrity checks. These scripts reproduce numerical
 analysis and figures, not PPO training or the original physics experiments.
 

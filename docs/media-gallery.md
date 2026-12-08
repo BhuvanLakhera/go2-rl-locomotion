@@ -79,11 +79,11 @@ the shorter audio/container tail is omitted from the silent copy.
 
 ## Historical reference
 
-[![Historical reference attempting stairs](../media/high-obstacle/historical-reference-stair-attempt.gif)](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4)
+[![Historical reference attempting stairs](../media/high-obstacle/historical-reference-stair-attempt.gif)](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4)
 
 The Model5099 reference is qualitative context for the climbing playback, not the
 Adaptive-Frontier Policy or a matched-command video comparison.
-[Previously published complete reference recording](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4).
+[Previously published complete reference recording](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4).
 This reference is separate from the 14 supplied gitmedia clips above.
 
 ## Recording context

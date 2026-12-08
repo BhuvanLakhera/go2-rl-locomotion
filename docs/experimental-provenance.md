@@ -12,7 +12,7 @@ tasks.
 
 Quantitative research comparisons retain the established **Fixed-Mixture Policy**
 and **Adaptive-Frontier Policy** identities. See the report's
-[policy identity mapping](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/blob/main/docs/POLICY_IDENTITY_MAPPING.md)
+[policy identity mapping](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/docs/POLICY_IDENTITY_MAPPING.md)
 and the original [media provenance](media-provenance.json). Existing filenames,
 checkpoint/source hashes, historical manifests and the frozen report/release are
 retained verbatim for traceability. They are not renamed or rewritten to match

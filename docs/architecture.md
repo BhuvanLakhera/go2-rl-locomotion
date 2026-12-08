@@ -16,7 +16,7 @@ I developed the Isaac Lab workflow across flat-ground locomotion, rough terrain,
 generalist tasks and high-obstacle continuation. The later obstacle-learning study
 changes how terrain-task exposure is allocated and measures both obstacle
 acquisition and ordinary locomotion. The technical report gives the published
-[methods and numerical comparison](https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl).
+[methods and numerical comparison](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl).
 
 Evaluation distinguishes partial acquisition from full supported traversal.
 Tracking errors, resets and motion-cost proxies provide additional views of the
