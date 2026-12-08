@@ -24,7 +24,7 @@ different simulated terrains.
 <tr><td width="50%"><a href="../media/recordings/friction-tiles.mp4"><img src="../media/rough/fixed-policy-friction-tiles.gif" width="440" alt="Blind high-obstacle locomotion policy on random-friction tiles"></a><br><strong>Friction-tile field</strong><br>Tiles with varying simulated friction.<br><a href="../media/recordings/friction-tiles.mp4">Watch / download MP4 · 53.86 s</a></td><td width="50%"><a href="../media/recordings/separate-block-course.mp4"><img src="../media/high-obstacle/separate-block-playback.gif" width="440" alt="Blind high-obstacle locomotion policy on separated blocks"></a><br><strong>Separate-block course</strong><br>Raised blocks separated by flat ground.<br><a href="../media/recordings/separate-block-course.mp4">Watch / download MP4 · 43.41 s</a></td></tr>
 </table>
 
-The [44-second staircase excerpt on the portfolio](https://bhuvanlakhera.github.io/projects/quadruped/simulation.html#clip-staircase-playback) shows the ending of the same source recording (approximately 67–111 s). The repository retains the full 111.30-second supplied video. Both versions show the 28 cm simulation scene, not a scored 28 cm benchmark.
+The [44-second staircase excerpt on the portfolio](https://bhuvanlakhera.github.io/projects/quadruped/simulation.html#clip-staircase-playback) shows the ending of the same source recording (approximately 67–111 s). The repository includes the full 111.30-second recording. Both versions show the 28 cm simulation scene, not a scored 28 cm benchmark.
 
 ## Physical block course
 
@@ -58,7 +58,7 @@ Repeated approaches on deformable foam pads, including a fall in sequence 1.
 
 ## Behavior after loss of support
 
-[![Complete supplied support-loss response](../media/previews/support-loss.gif)](../media/recordings/behavior-after-support-loss.mp4)
+[![Response after loss of support](../media/previews/support-loss.gif)](../media/recordings/behavior-after-support-loss.mp4)
 
 After losing support, the robot continues moving its legs and body, but does
 not return to a standing position before the video ends.
@@ -86,30 +86,21 @@ It is linked here rather than counted among the 14 videos stored in this reposit
 
 The pretrained Model5099 policy attempting stairs. This is not the adaptive
 policy from the matched training comparison.
-[Previously published complete reference recording](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4).
+[Full pretrained-reference recording](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4).
 
 
 ## Recording context
 
-- The 14 archived MP4s retain the full **supplied visual timeline** at its original speed. Several
-  source files were already trimmed or split-screen edited; this does not recover
-  an original camera master or establish synchronization between views.
-- Full videos are silent, resized H.264 copies for browser compatibility. No frame
-  interpolation, view compositing, invented motion or new policy execution was
-  used. Source and derivative identities are in the [expansion manifest](media-expansion-v1.json).
-- Simulation geometry and command descriptions come from recording notes. They
-  do not replace the frozen benchmark fixtures; some playback disables failure
-  terminations. Observation noise does not reproduce hardware latency or dynamics.
-- Hardware footage has no established exact controller/checkpoint or assistance
-  record here. Tethering and handlers remain visible. Clips can overlap events;
-  no success/failure rate is calculated from the collection.
+- The 14 archived MP4s preserve the full timeline and speed of the provided source files. Some sources were already trimmed or edited into split-screen views; synchronization between those views is unknown.
+- The videos are silent H.264 copies resized for browser playback, with no new runs, interpolation, compositing or synthesized frames. [Recording identities and encoding details](media-expansion-v1.json).
+- Simulation geometry and command descriptions come from recording notes, not the benchmark configurations. Some demonstrations disable failure terminations. Observation noise does not reproduce hardware latency or dynamics.
+- Exact controller checkpoints and assistance records are unavailable for the hardware footage. Tethers and handlers are visible. Some clips may show overlapping events, so the collection does not establish a success rate.
 - Earlier short GIFs and their [historical provenance](media-provenance.json) and
   [encoding record](media-optimization-v1.json) are unchanged. Historical
   filenames/identifiers remain in those records. New compact previews are
   documented in [preview provenance](media-preview-expansion-v1.json). The four newly animated
   gallery excerpts are documented in [playback fix provenance](media-playback-fix-v1.json).
 
-[Original measured results](results.md) · [Scope and negative results](limitations.md) ·
+[Original measured results](results.md) · [Experimental scope and limitations](limitations.md) ·
 [Experimental provenance](experimental-provenance.md) · [Media attribution](rights.md).
-The recordings illustrate behavior. Hardware safety and the exact checkpoints
-for the physical tests remain unverified. **approved_for_actuation: false**.
+Hardware safety remains unverified; see the [deployment and safety limitations](limitations.md).

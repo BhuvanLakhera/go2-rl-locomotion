@@ -69,7 +69,7 @@ Runtime integration brought another set of problems: observation packing, histor
 order, joint mapping, action scaling and position-target control. My work with
 Unitree SDK2 and CycloneDDS involved an older **48-observation controller stack**;
 that interface is separate from the later history-conditioned high-obstacle
-system. [Training and media context](docs/methodology.md).
+system. [Training and experiment details](docs/methodology.md).
 
 ## Watch the policy in simulation
 
@@ -78,7 +78,7 @@ friction and raised blocks. Click an animated preview to watch the full video.
 
 <table>
 <tr><td width="50%"><a href="media/recordings/rocky-stairs.mp4"><img src="media/rough/fixed-policy-rocky-trail.gif" width="440" alt="Blind high-obstacle locomotion policy on irregular rocky stairs"></a><br><strong>Rocky stairs</strong><br>Uneven treads, surface relief and changes of direction.</td><td width="50%"><a href="media/recordings/friction-tiles.mp4"><img src="media/rough/fixed-policy-friction-tiles.gif" width="440" alt="Blind high-obstacle locomotion policy crossing friction tiles"></a><br><strong>Friction variation</strong><br>Playback across a randomized friction-tile field.</td></tr>
-<tr><td width="50%"><a href="media/recordings/separate-block-course.mp4"><img src="media/high-obstacle/separate-block-playback.gif" width="440" alt="Blind high-obstacle locomotion policy on separate raised blocks"></a><br><strong>Separate-block course</strong><br>Raised blocks with ground between obstacles.</td><td width="50%"><a href="https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4"><img src="media/high-obstacle/historical-reference-stair-attempt.gif" width="440" alt="Historical reference attempting stairs in simulation"></a><br><strong>Historical reference</strong><br>The pretrained policy attempting stairs.</td></tr>
+<tr><td width="50%"><a href="media/recordings/separate-block-course.mp4"><img src="media/high-obstacle/separate-block-playback.gif" width="440" alt="Blind high-obstacle locomotion policy on separate raised blocks"></a><br><strong>Separate-block course</strong><br>Raised blocks with ground between obstacles.</td><td width="50%"><a href="https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4"><img src="media/high-obstacle/historical-reference-stair-attempt.gif" width="440" alt="Historical reference attempting stairs in simulation"></a><br><strong>Pretrained reference</strong><br>The pretrained policy attempting stairs.</td></tr>
 </table>
 
 [Watch the full 28 cm staircase simulation (1:51)](media/recordings/staircase-playback.mp4) · [Watch the 44-second excerpt on my portfolio](https://bhuvanlakhera.github.io/projects/quadruped/simulation.html#clip-staircase-playback).
@@ -93,7 +93,7 @@ foam pads and reflective surfaces. The exact checkpoints are not established
 for these recordings.
 
 <table>
-<tr><td width="50%"><a href="media/recordings/physical-block-take-2.mp4"><img src="media/previews/physical-block.gif" width="440" alt="Physical Go2 moving over a block with tether and handler visible"></a><br><strong>Block course</strong><br>Approaching and stepping onto a raised block.</td><td width="50%"><a href="media/recordings/foam-pad-sequence-2.mp4"><img src="media/hardware/physical-pad-course.gif" width="440" alt="Physical Go2 moving across foam pads in supplied split-screen views"></a><br><strong>Foam-pad course</strong><br>Foot placement on pads that move and deform.</td></tr>
+<tr><td width="50%"><a href="media/recordings/physical-block-take-2.mp4"><img src="media/previews/physical-block.gif" width="440" alt="Physical Go2 moving over a block with tether and handler visible"></a><br><strong>Block course</strong><br>Approaching and stepping onto a raised block.</td><td width="50%"><a href="media/recordings/foam-pad-sequence-2.mp4"><img src="media/hardware/physical-pad-course.gif" width="440" alt="Physical Go2 moving across foam pads in split-screen views"></a><br><strong>Foam-pad course</strong><br>Foot placement on pads that move and deform.</td></tr>
 <tr><td width="50%"><a href="media/recordings/reflective-panel-take-2.mp4"><img src="media/previews/reflective-panel-take-2.gif" width="440" alt="Physical Go2 crossing a reflective panel with tether visible"></a><br><strong>Reflective panel</strong><br>Foot contact on a reflective surface.</td><td width="50%"><a href="media/recordings/behavior-after-support-loss.mp4"><img src="media/previews/support-loss.gif" width="440" alt="Physical Go2 continuing leg and body motion after losing support without self-righting"></a><br><strong>Behavior after loss of support</strong><br>Active leg/body motion; the sequence ends without self-righting.</td></tr>
 </table>
 
@@ -122,13 +122,13 @@ The report explains the training comparison, task allocation and the terrains
 where adaptive sampling performed better. [Report v1.1.0](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/releases/tag/v1.1.0) ·
 [Citation](CITATION.cff).
 
-## Evaluation scope
+## Open engineering challenges
 
 The benchmark covers one training seed per approach in simulation. In a separate
 transfer experiment, fixed-batch-1 CPU output comparisons passed, but MuJoCo
 walking failed its body-height test. I am continuing to investigate transfer;
 hardware safety and training lineage remain unresolved.
-[Detailed results and limitations](docs/limitations.md).
+[Experimental scope and limitations](docs/limitations.md).
 [Engineering case study: numerical parity and sim-to-sim transfer](docs/numerical-parity-and-sim-transfer.md).
 
 ## Engineering and code
@@ -140,7 +140,7 @@ pipeline.
 Inspect its [source](https://github.com/BhuvanLakhera/robot-policy-tools/tree/main/src/robot_policy_tools),
 [tests](https://github.com/BhuvanLakhera/robot-policy-tools/tree/main/tests),
 [synthetic example](https://github.com/BhuvanLakhera/robot-policy-tools/blob/main/examples/synthetic.py)
-and [passing CPU CI](https://github.com/BhuvanLakhera/robot-policy-tools/actions/runs/43023067171).
+and [automated tests and CI](https://github.com/BhuvanLakhera/robot-policy-tools/actions/workflows/cpu.yml).
 
 For the obstacle-learning study, the
 [analysis scripts](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/tree/main/scripts)

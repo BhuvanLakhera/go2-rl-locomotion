@@ -37,7 +37,7 @@ the next observation.
 When transfer fails, each of these interfaces is a candidate for investigation.
 The observed failure does not identify which one is responsible.
 
-## The bounded MuJoCo test
+## MuJoCo walking test
 
 In the R2 MuJoCo walking test, the scene compiled and the model setup checks
 passed. The policy then ran in the feedback loop until the robot's root height
@@ -55,7 +55,7 @@ fell below the predefined minimum.
 The robot fell below the height threshold, so **MuJoCo R2 failed** despite the
 successful setup checks.
 
-## Reading the failure without inventing a cause
+## What the failure revealed
 
 Reviewing the recorded run, I found height oscillations, worsening posture and
 substantial heading drift. The cause remains unresolved; the review did not
@@ -73,4 +73,4 @@ not repeat a numerical test that already passed under its defined conditions.
 
 [Full results and limitations](limitations.md#retained-negative-results).
 The [architecture overview](architecture.md) explains the policy and runtime
-interfaces. Hardware deployment remains unqualified. **approved_for_actuation: false**.
+interfaces. Hardware deployment remains unqualified; see the [safety limitations](limitations.md).
