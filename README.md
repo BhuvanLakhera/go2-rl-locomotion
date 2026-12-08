@@ -5,7 +5,7 @@
 <p align="center"><img src="media/hero/fixed-policy-stair-demonstration.gif" width="640" alt="Blind high-obstacle locomotion policy climbing stairs in simulation"></p>
 <p align="center"><em>Simulation on stairs configured at 28 cm. Quantitative evaluation below uses 16–18 cm obstacles.</em></p>
 
-[Simulation terrain](#watch-the-policy-in-simulation) · [Physical tests](#on-the-physical-go2) · [Campus tour](#campus-field-demonstration) · [Recording archive](docs/media-gallery.md)
+[Project overview](https://bhuvanlakhera.github.io/projects/quadruped/index.html) · [Simulation terrain](#watch-the-policy-in-simulation) · [Physical tests](#on-the-physical-go2) · [Campus tour](#campus-field-demonstration) · [Recording archive](docs/media-gallery.md)
 
 I built a staged reinforcement-learning pipeline to investigate how far a Unitree
 Go2 can progress using proprioception alone. Starting with basic locomotion, I
