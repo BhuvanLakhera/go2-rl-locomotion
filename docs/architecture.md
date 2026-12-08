@@ -104,7 +104,7 @@ actor architecture or its inference-time inputs. I score complete climbs using
 the automated traversal detector and measure ordinary locomotion alongside
 obstacle acquisition.
 
-[Experimental results](results.md) · [Technical report, Section 2](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/v1.1.0/TECHNICAL_REPORT.md#2-system-and-methods) · [Policy identities](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/v1.1.0/docs/POLICY_IDENTITY_MAPPING.md)
+[Experimental results](results.md) · [Technical report, Section 2](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/v1.1.0/TECHNICAL_REPORT.md#2-system-and-methods) · [Policy identities](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/docs/POLICY_IDENTITY_MAPPING.md)
 
 ## Export and controller integration
 
