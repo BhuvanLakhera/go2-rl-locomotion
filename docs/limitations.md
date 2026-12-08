@@ -1,52 +1,47 @@
-# What this showcase does not establish
+# Evaluation, transfer and safety limitations
 
 ## Simulation, hardware and benchmark scope
 
-The 117/128 historical result is a detector-defined nominal simulation benchmark,
-with one trained policy per condition and two evaluation seeds. It is not an
-estimate of population-level training reliability. The historical reference is
-not an equal-budget control. Video excerpts add no benchmark episodes.
+The fixed-sampling policy completed 117/128 nominal simulated trials, scored by
+the traversal detector. Each approach used one training seed and two evaluation
+seeds. More independent training runs are needed to estimate reliability. The
+pretrained reference received no additional training in this comparison.
 
-The qualitative stair setup is described in my recording notes as 28 cm. It has no independently
-adjudicated supported-traversal rate at that height. Recording-note values for the
-other clips are configuration descriptions, not verified measurements of every
-visible obstacle. The supplied physical Go2 recordings have no established
-checkpoint identity or synchronized command/condition record in this showcase.
-Some are already split-screen edits, and tethers/handlers are visible; view
-synchronization and physical assistance are not independently established.
-A source folder labeled 15.5 cm is not independent step-height calibration.
+The 28 cm staircase is a configured simulation demonstration, not a measured
+success rate. The physical recordings are supervised demonstrations. Exact
+checkpoints, commands, assistance and synchronization between split-screen
+views are unavailable. The 15.5 cm label for the block course is not a calibrated
+height measurement.
 
-## Retained negative results
+<a id="retained-negative-results"></a>
 
-**Export parity V1 remains FAIL:** the cross-batch maximum discrepancy was
-1.1444091796875e-5 against a frozen 1e-5 tolerance, localized to FR_calf_joint.
-Matched-batch native/export error was zero. V1's 210 cases are not reinterpreted.
+## Export and simulator-transfer results
 
-**Export parity V2 remains scoped PASS:** only fixed batch 1 under the separately
-frozen CPU numerical profile. This is not variable-batch qualification, simulation
-observation validation or sim-to-real safety approval.
+**Export parity V1 failed.** Across 210 cases, matched-batch native/export error
+was zero, but the cross-batch discrepancy reached 1.1444091796875e-5 at
+FR_calf_joint, above the predefined 1e-5 tolerance.
 
-**MuJoCo R2 closed-loop qualification remains FAIL:** scene compilation and
-compiled-model assertions passed. The policy executed for 9.035
-simulated seconds, retaining 451 completed control intervals, 452 policy-call
-attempts and 1,807 physics rows. Integrated root height reached 0.179808457 m,
-below the frozen 0.18 m minimum. The offline review found height oscillations,
-posture deterioration and substantial heading drift; no unique causal failure
-mechanism was established. It did not rerun the policy or relax the gate.
-An earlier unrelated MuJoCo recording found in the wider workspace is not evidence
-that this failed high-obstacle-policy transfer run passed.
+**Export parity V2 passed for fixed batch size 1 on CPU.** It establishes output
+agreement for that profile, rather than variable-batch inference, simulator
+observation correctness or hardware safety.
+
+**MuJoCo R2 walking failed.** Scene compilation and setup checks passed. The policy
+ran for 9.035 simulated seconds, with 451 completed control intervals, 452 policy
+calls attempted and 1,807 physics rows. Root height reached 0.179808457 m, below
+the 0.18 m threshold. The robot showed height oscillations, deteriorating posture
+and heading drift. The cause remains unresolved. This diagnosis uses the recorded
+run; an earlier MuJoCo recording corresponds to a different experiment.
 
 ## Reproduction, disclosure and safety
 
-The historical generalist lineage is partly unresolved; the recovered July 8
-fresh recipe does not reproduce the July 16 checkpoint. This results-only
-repository is not a complete training pipeline. No weights, source implementation,
-private logs, robot assets or controller are included.
+The recovered July 8 training recipe does not reproduce the July 16 generalist
+checkpoint. This repository provides the engineering explanation, results and
+videos. Trained weights, training source, private logs, robot assets and the
+executable controller are not included.
 
-Physical footage does not validate a public safety system. Hardware safety and
-independent stopping remain unqualified. **approved_for_actuation: false.**
-No transport, robot command or executable controller is present.
+Hardware safety and independent emergency stopping have not been qualified.
+No robot-command transport or executable controller is included.
+**approved_for_actuation: false.**
 
-No training, export, policy inference, simulation or hardware test was executed
-to build this showcase. Only retained data, CPU media processing and local
-presentation checks were used. All original research decisions remain unchanged.
+The results are from the existing experiments; the repository preparation did
+not introduce new training, inference, simulation or hardware tests.
