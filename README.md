@@ -5,7 +5,7 @@
 <p align="center"><img src="media/hero/fixed-policy-stair-demonstration.gif" width="640" alt="Blind high-obstacle locomotion policy climbing stairs in simulation"></p>
 <p align="center"><em>Simulation on stairs configured at 28 cm. Quantitative evaluation below uses 16–18 cm obstacles.</em></p>
 
-[Simulation terrain](#watch-the-policy-in-simulation) · [Physical tests](#on-the-physical-go2) · [All 14 recordings](docs/media-gallery.md)
+[Simulation terrain](#watch-the-policy-in-simulation) · [Physical tests](#on-the-physical-go2) · [Campus tour](#campus-field-demonstration) · [Recording archive](docs/media-gallery.md)
 
 I built a staged reinforcement-learning pipeline to investigate how far a Unitree
 Go2 can progress using proprioception alone. Starting with basic locomotion, I
@@ -81,7 +81,7 @@ friction and raised blocks. Click an animated preview to watch the full video.
 <tr><td width="50%"><a href="media/recordings/separate-block-course.mp4"><img src="media/high-obstacle/separate-block-playback.gif" width="440" alt="Blind high-obstacle locomotion policy on separate raised blocks"></a><br><strong>Separate-block course</strong><br>Raised blocks with ground between obstacles.</td><td width="50%"><a href="https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/media/pretrained-reference-stair-attempt.mp4"><img src="media/high-obstacle/historical-reference-stair-attempt.gif" width="440" alt="Historical reference attempting stairs in simulation"></a><br><strong>Historical reference</strong><br>The pretrained policy attempting stairs.</td></tr>
 </table>
 
-[Watch the full 28 cm staircase simulation](media/recordings/staircase-playback.mp4).
+[Watch the full 28 cm staircase simulation (1:51)](media/recordings/staircase-playback.mp4) · [Watch the 44-second excerpt on my portfolio](https://bhuvanlakhera.github.io/projects/quadruped/simulation.html#clip-staircase-playback).
 These videos illustrate movement; they are not additional benchmark trials.
 The reference video shows the pretrained policy, not the adaptive policy.
 
@@ -97,8 +97,15 @@ for these recordings.
 <tr><td width="50%"><a href="media/recordings/reflective-panel-take-2.mp4"><img src="media/previews/reflective-panel-take-2.gif" width="440" alt="Physical Go2 crossing a reflective panel with tether visible"></a><br><strong>Reflective panel</strong><br>Foot contact on a reflective surface.</td><td width="50%"><a href="media/recordings/behavior-after-support-loss.mp4"><img src="media/previews/support-loss.gif" width="440" alt="Physical Go2 continuing leg and body motion after losing support without self-righting"></a><br><strong>Behavior after loss of support</strong><br>Active leg/body motion; the sequence ends without self-righting.</td></tr>
 </table>
 
-**[Watch all 14 recordings](docs/media-gallery.md)**, including repeated block
-and panel approaches, longer foam-pad sequences and ordinary locomotion.
+### Campus field demonstration
+
+[**Watch the Blind Policy Campus Tour (2:24)**](https://bhuvanlakhera.github.io/projects/quadruped/hardware.html#campus-tour) on my portfolio.
+The edited field demonstration follows the Go2 across paved paths, grass, slopes,
+uneven ground and a staircase labeled 17 cm in the video. Supervision and
+tethering are visible; sections marked 2× are played at double speed.
+
+[Explore the 14 archived recordings](docs/media-gallery.md), including repeated
+block and panel approaches, longer foam-pad sequences and ordinary locomotion.
 
 ## What the experiments taught me
 

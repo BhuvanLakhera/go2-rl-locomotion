@@ -30,7 +30,7 @@ available here for the 28 cm scene.
 The recovered July 8 fresh-training recipe is not an exact reproduction of the
 historical July 16 generalist checkpoint. The obstacle-learning comparison uses its own documented starting policy.
 
-Clips are continuous excerpts at their original timeline speed. Frame sampling,
+Archived clips and GIF excerpts retain their original timeline speed. The portfolio also offers a 44-second excerpt from the full staircase recording and a separate edited campus tour with labeled 2× sections. [Recording gallery](media-gallery.md). Frame sampling,
 resizing and GIF delay rounding are documented; there is no invented motion or
 interpolation. A loop restarts at its beginning. Already split-screen originals
 remain labeled as such, and selected clips do not summarize every attempt.

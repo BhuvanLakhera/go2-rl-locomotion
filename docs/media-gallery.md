@@ -1,7 +1,8 @@
 # Demonstration gallery
 
-**14 recordings: four simulation videos and ten physical tests.** Click any
-animated preview to watch or download the full video. The [main page](../README.md)
+**14 archived recordings: four simulation videos and ten physical tests.**
+The [campus field demonstration](https://bhuvanlakhera.github.io/projects/quadruped/hardware.html#campus-tour) is hosted separately on my portfolio.
+Click an animated preview to watch or download the video. The [main page](../README.md)
 shows a selection of these recordings.
 
 **Preview paused?** In [GitHub accessibility settings](https://github.com/settings/accessibility),
@@ -11,7 +12,7 @@ otherwise follow your system’s reduced-motion preference.
 [Simulation](#simulation) · [Block course](#physical-block-course) ·
 [Panel tests](#reflective-panel-tests) · [Pad courses](#foam-pad-courses) ·
 [Support-loss response](#behavior-after-loss-of-support) ·
-[Physical locomotion](#physical-locomotion) · [Recording context](#recording-context)
+[Physical locomotion](#physical-locomotion) · [Campus tour](#campus-field-demonstration) · [Recording context](#recording-context)
 
 ## Simulation
 
@@ -22,6 +23,8 @@ different simulated terrains.
 <tr><td width="50%"><a href="../media/recordings/staircase-playback.mp4"><img src="../media/hero/fixed-policy-stair-demonstration.gif" width="440" alt="Blind high-obstacle locomotion policy in the configured stair scene"></a><br><strong>Staircase playback</strong><br>Staircase configured at 28 cm.<br><a href="../media/recordings/staircase-playback.mp4">Watch / download MP4 · 111.30 s</a></td><td width="50%"><a href="../media/recordings/rocky-stairs.mp4"><img src="../media/rough/fixed-policy-rocky-trail.gif" width="440" alt="Blind high-obstacle locomotion policy on rocky stairs"></a><br><strong>Rocky stairs</strong><br>Irregular stairs, uneven treads and surface relief.<br><a href="../media/recordings/rocky-stairs.mp4">Watch / download MP4 · 93.02 s</a></td></tr>
 <tr><td width="50%"><a href="../media/recordings/friction-tiles.mp4"><img src="../media/rough/fixed-policy-friction-tiles.gif" width="440" alt="Blind high-obstacle locomotion policy on random-friction tiles"></a><br><strong>Friction-tile field</strong><br>Tiles with varying simulated friction.<br><a href="../media/recordings/friction-tiles.mp4">Watch / download MP4 · 53.86 s</a></td><td width="50%"><a href="../media/recordings/separate-block-course.mp4"><img src="../media/high-obstacle/separate-block-playback.gif" width="440" alt="Blind high-obstacle locomotion policy on separated blocks"></a><br><strong>Separate-block course</strong><br>Raised blocks separated by flat ground.<br><a href="../media/recordings/separate-block-course.mp4">Watch / download MP4 · 43.41 s</a></td></tr>
 </table>
+
+The [44-second staircase excerpt on the portfolio](https://bhuvanlakhera.github.io/projects/quadruped/simulation.html#clip-staircase-playback) shows the ending of the same source recording (approximately 67–111 s). The repository retains the full 111.30-second supplied video. Both versions show the 28 cm simulation scene, not a scored 28 cm benchmark.
 
 ## Physical block course
 
@@ -66,6 +69,15 @@ not return to a standing position before the video ends.
 
 <a href="../media/recordings/physical-locomotion.mp4"><img src="../media/hardware/physical-go2-locomotion.gif" width="440" alt="Physical Go2 locomotion recording"></a><br><strong>Physical Go2 locomotion</strong><br>Ordinary locomotion on the physical Go2.<br><a href="../media/recordings/physical-locomotion.mp4">Watch / download MP4 · 43.47 s</a>
 
+## Campus field demonstration
+
+[**Blind Policy Campus Tour · 2:24**](https://bhuvanlakhera.github.io/projects/quadruped/hardware.html#campus-tour)
+
+The edited campus recording shows walking across outdoor surfaces, slopes and
+terrain transitions, including a staircase labeled 17 cm. It is a supervised
+field demonstration, with tethering visible and existing 2× speed labels.
+It is linked here rather than counted among the 14 videos stored in this repository.
+
 <a id="historical-reference"></a>
 
 ## Historical reference
@@ -79,7 +91,7 @@ policy from the matched training comparison.
 
 ## Recording context
 
-- MP4s retain the full **supplied visual timeline** at its original speed. Several
+- The 14 archived MP4s retain the full **supplied visual timeline** at its original speed. Several
   source files were already trimmed or split-screen edited; this does not recover
   an original camera master or establish synchronization between views.
 - Full videos are silent, resized H.264 copies for browser compatibility. No frame
