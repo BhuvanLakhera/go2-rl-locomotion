@@ -55,16 +55,21 @@ action variation and effort proxies.
 
 <img src="media/figures/conceptual-architecture.svg" width="960" alt="Proprioception, commands and temporal context feed a blind actor; a privileged critic supports PPO training">
 
-The temporal representation gives the actor context about recent motion. During
-PPO training, an asymmetric critic receives privileged information that the actor
-does not use at inference. I developed the staged simulation/training workflow,
-evaluation and export interfaces around that separation.
+The actor combines a 45-value current observation with 64 features encoded from
+its 4,500-value history representation. A 109-input MLP with hidden widths
+512/256/128 and ELU activations outputs 12 residual joint-position actions at a
+nominal 50 Hz. During PPO training, an asymmetric critic receives privileged
+information that the actor does not use at inference.
+
+[Policy architecture and control interfaces](docs/architecture.md) explains the
+observation components, history packing, action mapping, PPO configuration and
+runtime interfaces. [Simulation chapter](https://bhuvanlakhera.github.io/projects/quadruped/simulation.html).
 
 Runtime integration brought another set of problems: observation packing, history
 order, joint mapping, action scaling and position-target control. My work with
 Unitree SDK2 and CycloneDDS involved an older **48-observation controller stack**;
 that interface is separate from the later history-conditioned high-obstacle
-system. [Architecture](docs/architecture.md) · [Training and media context](docs/methodology.md).
+system. [Training and media context](docs/methodology.md).
 
 ## Watch the policy in simulation
 
