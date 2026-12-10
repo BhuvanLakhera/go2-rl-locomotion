@@ -31,6 +31,6 @@ sampler in this comparison.
 - The 28 cm staircase video is a demonstration without a measured success rate
   or per-riser contact validation.
 
-Source: [public technical report](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/main/TECHNICAL_REPORT.md),
-[versioned report](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/releases/tag/v1.1.0).
+Source: [historical V1.1.0 report](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/blob/v1.1.0/TECHNICAL_REPORT.md),
+[current technical report V1.1.1 (Zenodo DOI)](https://doi.org/10.5281/zenodo.23912532).
 [Source and media provenance](media-provenance.json).

@@ -13,6 +13,7 @@ preferred-citation:
     - family-names: Muthirayan
       given-names: Deepan
   year: 2026
-  version: 1.1.0
-  url: "https://github.com/Bhuvanlakhera23/go2-obstacle-learning-rl/releases/tag/v1.1.0"
+  version: 1.1.1
+  doi: "10.5281/zenodo.23912532"
+  url: "https://doi.org/10.5281/zenodo.23912532"
   notes: "Technical report; no peer-reviewed publication claim."
