@@ -119,7 +119,7 @@ I investigate that question with **Deepan Muthirayan** in
 [*Experience Allocation and Acquisition–Retention Trade-offs in Blind Quadruped
 Obstacle Learning*](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl).
 The report explains the training comparison, task allocation and the terrains
-where adaptive sampling performed better. [Report v1.1.0](https://github.com/BhuvanLakhera/go2-obstacle-learning-rl/releases/tag/v1.1.0) ·
+where adaptive sampling performed better. [Technical report V1.1.1 (DOI)](https://doi.org/10.5281/zenodo.23912532) ·
 [Citation](CITATION.cff).
 
 ## Open engineering challenges
